@@ -1,0 +1,61 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Favorites Launcher Options</title>
+  <style>
+    body { font: 14px system-ui, sans-serif; margin: 20px auto; max-width: 780px; }
+    table { width: 100%; border-collapse: collapse; }
+    #table-container {
+      max-height: 400px;
+      overflow-y: auto;
+      border: 3px solid transparent;
+      border-radius: 4px;
+      transition: border-color 0.2s ease-in-out;
+    }
+    #table-container.is-scrollable {
+      border-color: #000;
+    }
+    th, td { border: 1px solid #ddd; padding: 6px; }
+    input[type="text"], input[type="number"] { width: 100%; box-sizing: border-box; }
+    #msg { margin-top: 8px; color: #2a7; }
+    #msg.msg--error { color: #d93025; }
+    #table tbody tr { cursor: move; }
+  </style>
+</head>
+<body>
+  <h1>Favorites Launcher</h1>
+
+  <section>
+    <h2>General</h2>
+    <p>
+        <label>Number of columns: <select id="columns"><option value="1">1</option><option value="2" selected>2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select></label>
+    </p>
+    <p>
+      <label><input type="radio" name="opentab" value="new" id="tab-new" checked> Open in new tab</label>
+      <label><input type="radio" name="opentab" value="current" id="tab-current"> Open in current tab</label>
+    </p>
+  </section>
+
+  <section>
+    <h2>Shortcuts</h2>
+    <div id="table-container">
+      <table id="table">
+        <thead>
+          <tr><th></th><th>Title</th><th>URL</th><th>Key</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p>
+      <button id="add">Add shortcut</button>
+      <button id="edit" disabled>Edit</button>
+      <button id="save" disabled>Save</button>
+      <button id="del" disabled>Delete</button>
+    </p>
+    <div id="msg"></div>
+  </section>
+
+  <script type="module" src="js/options.js"></script>
+</body>
+</html>
