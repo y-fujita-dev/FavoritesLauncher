@@ -17,7 +17,7 @@
     "service_worker": "js/background.js",
     "type": "module"
   },
-  "permissions": ["tabs", "storage"],
+  "permissions": ["activeTab", "storage"],
   "commands": {
     "_execute_action": {
       "suggested_key": {
