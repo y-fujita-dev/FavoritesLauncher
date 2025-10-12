@@ -1,6 +1,6 @@
 {
   "name": "favorites-launcher",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Quickly open your favorite websites from a popup or with keyboard shortcuts.",
   "scripts": {
     "build": "tsc"
